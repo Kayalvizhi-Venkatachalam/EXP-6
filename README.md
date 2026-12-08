@@ -1,8 +1,8 @@
 # EXPERIMENT NO. 6 – CHARACTERISTICS OF LVDT
 
-| **Name: BUSHPIKA C** | | **Reg. No.: 212225230038** | |
+| **Name: KAYALVIZHI V M** | | **Reg. No.: 212225040183** | |
 |---|---|---|---|
-| **Date:03.12.2026** | 
+| **Date:03.11.2026** | 
 
 ---
 
